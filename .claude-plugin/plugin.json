@@ -1,0 +1,6 @@
+{
+  "name": "jira-buddies",
+  "version": "0.1.0",
+  "description": "A live board pane where agent buddies work Jira tickets (prototype, demo data)",
+  "types": "./types/index.d.ts"
+}
